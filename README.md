@@ -42,7 +42,7 @@ data-project/
 │   ├── 02_analyze.py           run sql/analysis.sql on SQLite, write output/
 │   └── 03_export_dashboard_data.py   package results + SQL for the dashboard
 ├── output/         one CSV per query, plus results.json
-└── dashboard/      index.html (dashboard page) and data/*.json
+└── dashboard/      page code of the hosted dashboard (index.html) and its data/*.json
 ```
 
 ## Reproduce
