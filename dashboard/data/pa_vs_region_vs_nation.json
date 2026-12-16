@@ -1,0 +1,126 @@
+{
+ "rows": [
+  {
+   "fiscal_year": 2001,
+   "pa_adult_approval_pct": 49.6,
+   "rest_of_region_adult_approval_pct": 38.7,
+   "us_adult_approval_pct": 39.1,
+   "pa_gap_vs_us_pts": 10.5,
+   "pa_claims_per_1000": 11.79,
+   "us_claims_per_1000": 11.02,
+   "pa_child_approval_pct": 56.9,
+   "us_child_approval_pct": 43.9
+  },
+  {
+   "fiscal_year": 2002,
+   "pa_adult_approval_pct": 44.9,
+   "rest_of_region_adult_approval_pct": 38.4,
+   "us_adult_approval_pct": 37.4,
+   "pa_gap_vs_us_pts": 7.5,
+   "pa_claims_per_1000": 12.52,
+   "us_claims_per_1000": 11.89,
+   "pa_child_approval_pct": 56.2,
+   "us_child_approval_pct": 43.5
+  },
+  {
+   "fiscal_year": 2003,
+   "pa_adult_approval_pct": 43.2,
+   "rest_of_region_adult_approval_pct": 35.2,
+   "us_adult_approval_pct": 35.7,
+   "pa_gap_vs_us_pts": 7.5,
+   "pa_claims_per_1000": 12.87,
+   "us_claims_per_1000": 12.19,
+   "pa_child_approval_pct": 53.9,
+   "us_child_approval_pct": 43.5
+  },
+  {
+   "fiscal_year": 2004,
+   "pa_adult_approval_pct": 40.5,
+   "rest_of_region_adult_approval_pct": 37.2,
+   "us_adult_approval_pct": 35.6,
+   "pa_gap_vs_us_pts": 4.9,
+   "pa_claims_per_1000": 13.8,
+   "us_claims_per_1000": 12.51,
+   "pa_child_approval_pct": 52.9,
+   "us_child_approval_pct": 43.0
+  },
+  {
+   "fiscal_year": 2005,
+   "pa_adult_approval_pct": 38.5,
+   "rest_of_region_adult_approval_pct": 38.8,
+   "us_adult_approval_pct": 34.7,
+   "pa_gap_vs_us_pts": 3.8,
+   "pa_claims_per_1000": 14.11,
+   "us_claims_per_1000": 12.08,
+   "pa_child_approval_pct": 53.8,
+   "us_child_approval_pct": 42.3
+  },
+  {
+   "fiscal_year": 2006,
+   "pa_adult_approval_pct": 38.5,
+   "rest_of_region_adult_approval_pct": 37.5,
+   "us_adult_approval_pct": 34.3,
+   "pa_gap_vs_us_pts": 4.2,
+   "pa_claims_per_1000": 14.25,
+   "us_claims_per_1000": 11.79,
+   "pa_child_approval_pct": 53.0,
+   "us_child_approval_pct": 41.7
+  },
+  {
+   "fiscal_year": 2007,
+   "pa_adult_approval_pct": 35.1,
+   "rest_of_region_adult_approval_pct": 34.5,
+   "us_adult_approval_pct": 33.9,
+   "pa_gap_vs_us_pts": 1.2,
+   "pa_claims_per_1000": 14.11,
+   "us_claims_per_1000": 11.71,
+   "pa_child_approval_pct": 48.6,
+   "us_child_approval_pct": 40.8
+  },
+  {
+   "fiscal_year": 2008,
+   "pa_adult_approval_pct": 34.1,
+   "rest_of_region_adult_approval_pct": 36.0,
+   "us_adult_approval_pct": 35.1,
+   "pa_gap_vs_us_pts": -1.0,
+   "pa_claims_per_1000": 13.98,
+   "us_claims_per_1000": 11.94,
+   "pa_child_approval_pct": 50.3,
+   "us_child_approval_pct": 42.2
+  },
+  {
+   "fiscal_year": 2009,
+   "pa_adult_approval_pct": 32.5,
+   "rest_of_region_adult_approval_pct": 36.4,
+   "us_adult_approval_pct": 35.7,
+   "pa_gap_vs_us_pts": -3.2,
+   "pa_claims_per_1000": 15.14,
+   "us_claims_per_1000": 13.61,
+   "pa_child_approval_pct": 48.4,
+   "us_child_approval_pct": 43.0
+  },
+  {
+   "fiscal_year": 2010,
+   "pa_adult_approval_pct": 31.8,
+   "rest_of_region_adult_approval_pct": 35.9,
+   "us_adult_approval_pct": 34.3,
+   "pa_gap_vs_us_pts": -2.5,
+   "pa_claims_per_1000": 15.6,
+   "us_claims_per_1000": 14.05,
+   "pa_child_approval_pct": 47.1,
+   "us_child_approval_pct": 41.2
+  }
+ ],
+ "meta": [
+  {
+   "label": "analysis.sql",
+   "value": "WITH pa AS (\n  SELECT fiscal_year,\n         100.0 * adult_favorable / adult_determinations AS pa_pct,\n         1000.0 * adult_receipts / eligible_adult_pop   AS pa_claims_per_1000,\n         100.0 * child_favorable / child_determinations AS pa_child_pct\n  FROM workload WHERE state = 'PA'),\nregion AS (\n  SELECT fiscal_year, 100.0 * SUM(adult_favorable) / SUM(adult_determinations) AS phl_pct\n  FROM workload WHERE region = 'PHL' AND state <> 'PA' GROUP BY fiscal_year),\nnation AS (\n  SELECT fiscal_year,\n         100.0 * SUM(adult_favorable) / SUM(adult_determinations) AS us_pct,\n         1000.0 * SUM(adult_receipts) / SUM(eligible_adult_pop)   AS us_claims_per_1000,\n         100.0 * SUM(child_favorable) / SUM(child_determinations) AS us_child_pct\n  FROM workload GROUP BY fiscal_year)\nSELECT pa.fiscal_year,\n       ROUND(pa.pa_pct, 1)  AS pa_adult_approval_pct,\n       ROUND(r.phl_pct, 1)  AS rest_of_region_adult_approval_pct,\n       ROUND(n.us_pct, 1)   AS us_adult_approval_pct,\n       ROUND(pa.pa_pct - n.us_pct, 1) AS pa_gap_vs_us_pts,\n       ROUND(pa.pa_claims_per_1000, 2) AS pa_claims_per_1000,\n       ROUND(n.us_claims_per_1000, 2)  AS us_claims_per_1000,\n       ROUND(pa.pa_child_pct, 1) AS pa_child_approval_pct,\n       ROUND(n.us_child_pct, 1)  AS us_child_approval_pct\nFROM pa JOIN region r USING (fiscal_year) JOIN nation n USING (fiscal_year)\nORDER BY pa.fiscal_year;",
+   "type": "code",
+   "lang": "sql"
+  },
+  {
+   "label": "Input",
+   "value": "SSA State Agency Fiscal Year Workload Data (SSA-SA-FYWL.csv), FY2001-FY2010, cleaned by scripts/01_clean.py"
+  }
+ ]
+}

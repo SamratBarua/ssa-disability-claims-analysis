@@ -1,0 +1,380 @@
+{
+ "rows": [
+  {
+   "state": "DC",
+   "region": "PHL",
+   "fy2007_claims": 3327,
+   "fy2010_claims": 10077,
+   "pct_change": 202.9
+  },
+  {
+   "state": "DE",
+   "region": "PHL",
+   "fy2007_claims": 4328,
+   "fy2010_claims": 6668,
+   "pct_change": 54.1
+  },
+  {
+   "state": "PR",
+   "region": "NYC",
+   "fy2007_claims": 16700,
+   "fy2010_claims": 25283,
+   "pct_change": 51.4
+  },
+  {
+   "state": "AZ",
+   "region": "SFO",
+   "fy2007_claims": 27236,
+   "fy2010_claims": 41145,
+   "pct_change": 51.1
+  },
+  {
+   "state": "FL",
+   "region": "ATL",
+   "fy2007_claims": 120483,
+   "fy2010_claims": 172118,
+   "pct_change": 42.9
+  },
+  {
+   "state": "AL",
+   "region": "ATL",
+   "fy2007_claims": 50212,
+   "fy2010_claims": 69540,
+   "pct_change": 38.5
+  },
+  {
+   "state": "TN",
+   "region": "ATL",
+   "fy2007_claims": 55855,
+   "fy2010_claims": 76279,
+   "pct_change": 36.6
+  },
+  {
+   "state": "WY",
+   "region": "DEN",
+   "fy2007_claims": 2617,
+   "fy2010_claims": 3568,
+   "pct_change": 36.3
+  },
+  {
+   "state": "HI",
+   "region": "SFO",
+   "fy2007_claims": 5913,
+   "fy2010_claims": 7902,
+   "pct_change": 33.6
+  },
+  {
+   "state": "MT",
+   "region": "DEN",
+   "fy2007_claims": 5804,
+   "fy2010_claims": 7731,
+   "pct_change": 33.2
+  },
+  {
+   "state": "OR",
+   "region": "SEA",
+   "fy2007_claims": 24593,
+   "fy2010_claims": 32156,
+   "pct_change": 30.8
+  },
+  {
+   "state": "TX",
+   "region": "DAL",
+   "fy2007_claims": 152253,
+   "fy2010_claims": 199120,
+   "pct_change": 30.8
+  },
+  {
+   "state": "IA",
+   "region": "KCM",
+   "fy2007_claims": 16488,
+   "fy2010_claims": 21500,
+   "pct_change": 30.4
+  },
+  {
+   "state": "WA",
+   "region": "SEA",
+   "fy2007_claims": 38938,
+   "fy2010_claims": 50362,
+   "pct_change": 29.3
+  },
+  {
+   "state": "IN",
+   "region": "CHI",
+   "fy2007_claims": 48633,
+   "fy2010_claims": 62743,
+   "pct_change": 29.0
+  },
+  {
+   "state": "NH",
+   "region": "BOS",
+   "fy2007_claims": 7812,
+   "fy2010_claims": 10039,
+   "pct_change": 28.5
+  },
+  {
+   "state": "NC",
+   "region": "ATL",
+   "fy2007_claims": 74496,
+   "fy2010_claims": 94394,
+   "pct_change": 26.7
+  },
+  {
+   "state": "RI",
+   "region": "BOS",
+   "fy2007_claims": 7848,
+   "fy2010_claims": 9942,
+   "pct_change": 26.7
+  },
+  {
+   "state": "MO",
+   "region": "KCM",
+   "fy2007_claims": 52736,
+   "fy2010_claims": 66216,
+   "pct_change": 25.6
+  },
+  {
+   "state": "SC",
+   "region": "ATL",
+   "fy2007_claims": 38393,
+   "fy2010_claims": 48235,
+   "pct_change": 25.6
+  },
+  {
+   "state": "LA",
+   "region": "DAL",
+   "fy2007_claims": 44384,
+   "fy2010_claims": 55243,
+   "pct_change": 24.5
+  },
+  {
+   "state": "WI",
+   "region": "CHI",
+   "fy2007_claims": 35756,
+   "fy2010_claims": 44468,
+   "pct_change": 24.4
+  },
+  {
+   "state": "OK",
+   "region": "DAL",
+   "fy2007_claims": 30360,
+   "fy2010_claims": 37620,
+   "pct_change": 23.9
+  },
+  {
+   "state": "MN",
+   "region": "CHI",
+   "fy2007_claims": 29475,
+   "fy2010_claims": 36385,
+   "pct_change": 23.4
+  },
+  {
+   "state": "UT",
+   "region": "DEN",
+   "fy2007_claims": 8630,
+   "fy2010_claims": 10648,
+   "pct_change": 23.4
+  },
+  {
+   "state": "NM",
+   "region": "DAL",
+   "fy2007_claims": 15815,
+   "fy2010_claims": 19365,
+   "pct_change": 22.4
+  },
+  {
+   "state": "VT",
+   "region": "BOS",
+   "fy2007_claims": 4240,
+   "fy2010_claims": 5181,
+   "pct_change": 22.2
+  },
+  {
+   "state": "ME",
+   "region": "BOS",
+   "fy2007_claims": 11172,
+   "fy2010_claims": 13570,
+   "pct_change": 21.5
+  },
+  {
+   "state": "KY",
+   "region": "ATL",
+   "fy2007_claims": 49401,
+   "fy2010_claims": 59663,
+   "pct_change": 20.8
+  },
+  {
+   "state": "IL",
+   "region": "CHI",
+   "fy2007_claims": 77536,
+   "fy2010_claims": 93476,
+   "pct_change": 20.6
+  },
+  {
+   "state": "GA",
+   "region": "ATL",
+   "fy2007_claims": 68031,
+   "fy2010_claims": 81999,
+   "pct_change": 20.5
+  },
+  {
+   "state": "ID",
+   "region": "SEA",
+   "fy2007_claims": 10261,
+   "fy2010_claims": 12358,
+   "pct_change": 20.4
+  },
+  {
+   "state": "CO",
+   "region": "DEN",
+   "fy2007_claims": 25082,
+   "fy2010_claims": 30108,
+   "pct_change": 20.0
+  },
+  {
+   "state": "SD",
+   "region": "DEN",
+   "fy2007_claims": 4544,
+   "fy2010_claims": 5415,
+   "pct_change": 19.2
+  },
+  {
+   "state": "NY",
+   "region": "NYC",
+   "fy2007_claims": 122416,
+   "fy2010_claims": 145526,
+   "pct_change": 18.9
+  },
+  {
+   "state": "MA",
+   "region": "BOS",
+   "fy2007_claims": 43552,
+   "fy2010_claims": 51243,
+   "pct_change": 17.7
+  },
+  {
+   "state": "AR",
+   "region": "DAL",
+   "fy2007_claims": 31557,
+   "fy2010_claims": 37012,
+   "pct_change": 17.3
+  },
+  {
+   "state": "AK",
+   "region": "SEA",
+   "fy2007_claims": 3890,
+   "fy2010_claims": 4535,
+   "pct_change": 16.6
+  },
+  {
+   "state": "CA",
+   "region": "SFO",
+   "fy2007_claims": 208431,
+   "fy2010_claims": 241710,
+   "pct_change": 16.0
+  },
+  {
+   "state": "NV",
+   "region": "SFO",
+   "fy2007_claims": 14246,
+   "fy2010_claims": 16428,
+   "pct_change": 15.3
+  },
+  {
+   "state": "WV",
+   "region": "PHL",
+   "fy2007_claims": 23549,
+   "fy2010_claims": 26918,
+   "pct_change": 14.3
+  },
+  {
+   "state": "NJ",
+   "region": "NYC",
+   "fy2007_claims": 44145,
+   "fy2010_claims": 50253,
+   "pct_change": 13.8
+  },
+  {
+   "state": "CT",
+   "region": "BOS",
+   "fy2007_claims": 20993,
+   "fy2010_claims": 23784,
+   "pct_change": 13.3
+  },
+  {
+   "state": "PA",
+   "region": "PHL",
+   "fy2007_claims": 102055,
+   "fy2010_claims": 115408,
+   "pct_change": 13.1
+  },
+  {
+   "state": "NE",
+   "region": "KCM",
+   "fy2007_claims": 10409,
+   "fy2010_claims": 11700,
+   "pct_change": 12.4
+  },
+  {
+   "state": "KS",
+   "region": "KCM",
+   "fy2007_claims": 17778,
+   "fy2010_claims": 19690,
+   "pct_change": 10.8
+  },
+  {
+   "state": "OH",
+   "region": "CHI",
+   "fy2007_claims": 98092,
+   "fy2010_claims": 108494,
+   "pct_change": 10.6
+  },
+  {
+   "state": "MI",
+   "region": "CHI",
+   "fy2007_claims": 90158,
+   "fy2010_claims": 98215,
+   "pct_change": 8.9
+  },
+  {
+   "state": "MS",
+   "region": "ATL",
+   "fy2007_claims": 38664,
+   "fy2010_claims": 41881,
+   "pct_change": 8.3
+  },
+  {
+   "state": "ND",
+   "region": "DEN",
+   "fy2007_claims": 3305,
+   "fy2010_claims": 3578,
+   "pct_change": 8.3
+  },
+  {
+   "state": "VA",
+   "region": "PHL",
+   "fy2007_claims": 45813,
+   "fy2010_claims": 49282,
+   "pct_change": 7.6
+  },
+  {
+   "state": "MD",
+   "region": "PHL",
+   "fy2007_claims": 34312,
+   "fy2010_claims": 34521,
+   "pct_change": 0.6
+  }
+ ],
+ "meta": [
+  {
+   "label": "analysis.sql",
+   "value": "SELECT a.state, a.region,\n       a.adult_receipts AS fy2007_claims,\n       b.adult_receipts AS fy2010_claims,\n       ROUND(100.0 * (b.adult_receipts - a.adult_receipts) / a.adult_receipts, 1) AS pct_change\nFROM workload a\nJOIN workload b ON b.state = a.state AND b.fiscal_year = 2010\nWHERE a.fiscal_year = 2007\nORDER BY pct_change DESC;",
+   "type": "code",
+   "lang": "sql"
+  },
+  {
+   "label": "Input",
+   "value": "SSA State Agency Fiscal Year Workload Data (SSA-SA-FYWL.csv), FY2001-FY2010, cleaned by scripts/01_clean.py"
+  }
+ ]
+}

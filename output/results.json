@@ -1,0 +1,1262 @@
+{
+ "national_trend": [
+  {
+   "fiscal_year": 2001,
+   "adult_claims_received": 1879883,
+   "child_claims_received": 354360,
+   "decisions_made": 2109682,
+   "approvals": 841237,
+   "adult_approval_pct": 39.1,
+   "child_approval_pct": 43.9,
+   "adult_claims_per_1000": 11.02
+  },
+  {
+   "fiscal_year": 2002,
+   "adult_claims_received": 2051349,
+   "child_claims_received": 385831,
+   "decisions_made": 2327325,
+   "approvals": 893588,
+   "adult_approval_pct": 37.4,
+   "child_approval_pct": 43.5,
+   "adult_claims_per_1000": 11.89
+  },
+  {
+   "fiscal_year": 2003,
+   "adult_claims_received": 2123714,
+   "child_claims_received": 407418,
+   "decisions_made": 2477131,
+   "approvals": 914768,
+   "adult_approval_pct": 35.7,
+   "child_approval_pct": 43.5,
+   "adult_claims_per_1000": 12.19
+  },
+  {
+   "fiscal_year": 2004,
+   "adult_claims_received": 2201987,
+   "child_claims_received": 423420,
+   "decisions_made": 2517846,
+   "approvals": 925904,
+   "adult_approval_pct": 35.6,
+   "child_approval_pct": 43.0,
+   "adult_claims_per_1000": 12.51
+  },
+  {
+   "fiscal_year": 2005,
+   "adult_claims_received": 2146710,
+   "child_claims_received": 413111,
+   "decisions_made": 2561343,
+   "approvals": 921108,
+   "adult_approval_pct": 34.7,
+   "child_approval_pct": 42.3,
+   "adult_claims_per_1000": 12.08
+  },
+  {
+   "fiscal_year": 2006,
+   "adult_claims_received": 2117155,
+   "child_claims_received": 403429,
+   "decisions_made": 2478067,
+   "approvals": 878584,
+   "adult_approval_pct": 34.3,
+   "child_approval_pct": 41.7,
+   "adult_claims_per_1000": 11.79
+  },
+  {
+   "fiscal_year": 2007,
+   "adult_claims_received": 2122717,
+   "child_claims_received": 408320,
+   "decisions_made": 2472879,
+   "approvals": 866044,
+   "adult_approval_pct": 33.9,
+   "child_approval_pct": 40.8,
+   "adult_claims_per_1000": 11.71
+  },
+  {
+   "fiscal_year": 2008,
+   "adult_claims_received": 2182493,
+   "child_claims_received": 415677,
+   "decisions_made": 2525626,
+   "approvals": 914837,
+   "adult_approval_pct": 35.1,
+   "child_approval_pct": 42.2,
+   "adult_claims_per_1000": 11.94
+  },
+  {
+   "fiscal_year": 2009,
+   "adult_claims_received": 2503464,
+   "child_claims_received": 471965,
+   "decisions_made": 2678835,
+   "approvals": 987789,
+   "adult_approval_pct": 35.7,
+   "child_approval_pct": 43.0,
+   "adult_claims_per_1000": 13.61
+  },
+  {
+   "fiscal_year": 2010,
+   "adult_claims_received": 2600695,
+   "child_claims_received": 485665,
+   "decisions_made": 2960283,
+   "approvals": 1046947,
+   "adult_approval_pct": 34.3,
+   "child_approval_pct": 41.2,
+   "adult_claims_per_1000": 14.05
+  }
+ ],
+ "surge_by_state": [
+  {
+   "state": "DC",
+   "region": "PHL",
+   "fy2007_claims": 3327,
+   "fy2010_claims": 10077,
+   "pct_change": 202.9
+  },
+  {
+   "state": "DE",
+   "region": "PHL",
+   "fy2007_claims": 4328,
+   "fy2010_claims": 6668,
+   "pct_change": 54.1
+  },
+  {
+   "state": "PR",
+   "region": "NYC",
+   "fy2007_claims": 16700,
+   "fy2010_claims": 25283,
+   "pct_change": 51.4
+  },
+  {
+   "state": "AZ",
+   "region": "SFO",
+   "fy2007_claims": 27236,
+   "fy2010_claims": 41145,
+   "pct_change": 51.1
+  },
+  {
+   "state": "FL",
+   "region": "ATL",
+   "fy2007_claims": 120483,
+   "fy2010_claims": 172118,
+   "pct_change": 42.9
+  },
+  {
+   "state": "AL",
+   "region": "ATL",
+   "fy2007_claims": 50212,
+   "fy2010_claims": 69540,
+   "pct_change": 38.5
+  },
+  {
+   "state": "TN",
+   "region": "ATL",
+   "fy2007_claims": 55855,
+   "fy2010_claims": 76279,
+   "pct_change": 36.6
+  },
+  {
+   "state": "WY",
+   "region": "DEN",
+   "fy2007_claims": 2617,
+   "fy2010_claims": 3568,
+   "pct_change": 36.3
+  },
+  {
+   "state": "HI",
+   "region": "SFO",
+   "fy2007_claims": 5913,
+   "fy2010_claims": 7902,
+   "pct_change": 33.6
+  },
+  {
+   "state": "MT",
+   "region": "DEN",
+   "fy2007_claims": 5804,
+   "fy2010_claims": 7731,
+   "pct_change": 33.2
+  },
+  {
+   "state": "OR",
+   "region": "SEA",
+   "fy2007_claims": 24593,
+   "fy2010_claims": 32156,
+   "pct_change": 30.8
+  },
+  {
+   "state": "TX",
+   "region": "DAL",
+   "fy2007_claims": 152253,
+   "fy2010_claims": 199120,
+   "pct_change": 30.8
+  },
+  {
+   "state": "IA",
+   "region": "KCM",
+   "fy2007_claims": 16488,
+   "fy2010_claims": 21500,
+   "pct_change": 30.4
+  },
+  {
+   "state": "WA",
+   "region": "SEA",
+   "fy2007_claims": 38938,
+   "fy2010_claims": 50362,
+   "pct_change": 29.3
+  },
+  {
+   "state": "IN",
+   "region": "CHI",
+   "fy2007_claims": 48633,
+   "fy2010_claims": 62743,
+   "pct_change": 29.0
+  },
+  {
+   "state": "NH",
+   "region": "BOS",
+   "fy2007_claims": 7812,
+   "fy2010_claims": 10039,
+   "pct_change": 28.5
+  },
+  {
+   "state": "NC",
+   "region": "ATL",
+   "fy2007_claims": 74496,
+   "fy2010_claims": 94394,
+   "pct_change": 26.7
+  },
+  {
+   "state": "RI",
+   "region": "BOS",
+   "fy2007_claims": 7848,
+   "fy2010_claims": 9942,
+   "pct_change": 26.7
+  },
+  {
+   "state": "MO",
+   "region": "KCM",
+   "fy2007_claims": 52736,
+   "fy2010_claims": 66216,
+   "pct_change": 25.6
+  },
+  {
+   "state": "SC",
+   "region": "ATL",
+   "fy2007_claims": 38393,
+   "fy2010_claims": 48235,
+   "pct_change": 25.6
+  },
+  {
+   "state": "LA",
+   "region": "DAL",
+   "fy2007_claims": 44384,
+   "fy2010_claims": 55243,
+   "pct_change": 24.5
+  },
+  {
+   "state": "WI",
+   "region": "CHI",
+   "fy2007_claims": 35756,
+   "fy2010_claims": 44468,
+   "pct_change": 24.4
+  },
+  {
+   "state": "OK",
+   "region": "DAL",
+   "fy2007_claims": 30360,
+   "fy2010_claims": 37620,
+   "pct_change": 23.9
+  },
+  {
+   "state": "MN",
+   "region": "CHI",
+   "fy2007_claims": 29475,
+   "fy2010_claims": 36385,
+   "pct_change": 23.4
+  },
+  {
+   "state": "UT",
+   "region": "DEN",
+   "fy2007_claims": 8630,
+   "fy2010_claims": 10648,
+   "pct_change": 23.4
+  },
+  {
+   "state": "NM",
+   "region": "DAL",
+   "fy2007_claims": 15815,
+   "fy2010_claims": 19365,
+   "pct_change": 22.4
+  },
+  {
+   "state": "VT",
+   "region": "BOS",
+   "fy2007_claims": 4240,
+   "fy2010_claims": 5181,
+   "pct_change": 22.2
+  },
+  {
+   "state": "ME",
+   "region": "BOS",
+   "fy2007_claims": 11172,
+   "fy2010_claims": 13570,
+   "pct_change": 21.5
+  },
+  {
+   "state": "KY",
+   "region": "ATL",
+   "fy2007_claims": 49401,
+   "fy2010_claims": 59663,
+   "pct_change": 20.8
+  },
+  {
+   "state": "IL",
+   "region": "CHI",
+   "fy2007_claims": 77536,
+   "fy2010_claims": 93476,
+   "pct_change": 20.6
+  },
+  {
+   "state": "GA",
+   "region": "ATL",
+   "fy2007_claims": 68031,
+   "fy2010_claims": 81999,
+   "pct_change": 20.5
+  },
+  {
+   "state": "ID",
+   "region": "SEA",
+   "fy2007_claims": 10261,
+   "fy2010_claims": 12358,
+   "pct_change": 20.4
+  },
+  {
+   "state": "CO",
+   "region": "DEN",
+   "fy2007_claims": 25082,
+   "fy2010_claims": 30108,
+   "pct_change": 20.0
+  },
+  {
+   "state": "SD",
+   "region": "DEN",
+   "fy2007_claims": 4544,
+   "fy2010_claims": 5415,
+   "pct_change": 19.2
+  },
+  {
+   "state": "NY",
+   "region": "NYC",
+   "fy2007_claims": 122416,
+   "fy2010_claims": 145526,
+   "pct_change": 18.9
+  },
+  {
+   "state": "MA",
+   "region": "BOS",
+   "fy2007_claims": 43552,
+   "fy2010_claims": 51243,
+   "pct_change": 17.7
+  },
+  {
+   "state": "AR",
+   "region": "DAL",
+   "fy2007_claims": 31557,
+   "fy2010_claims": 37012,
+   "pct_change": 17.3
+  },
+  {
+   "state": "AK",
+   "region": "SEA",
+   "fy2007_claims": 3890,
+   "fy2010_claims": 4535,
+   "pct_change": 16.6
+  },
+  {
+   "state": "CA",
+   "region": "SFO",
+   "fy2007_claims": 208431,
+   "fy2010_claims": 241710,
+   "pct_change": 16.0
+  },
+  {
+   "state": "NV",
+   "region": "SFO",
+   "fy2007_claims": 14246,
+   "fy2010_claims": 16428,
+   "pct_change": 15.3
+  },
+  {
+   "state": "WV",
+   "region": "PHL",
+   "fy2007_claims": 23549,
+   "fy2010_claims": 26918,
+   "pct_change": 14.3
+  },
+  {
+   "state": "NJ",
+   "region": "NYC",
+   "fy2007_claims": 44145,
+   "fy2010_claims": 50253,
+   "pct_change": 13.8
+  },
+  {
+   "state": "CT",
+   "region": "BOS",
+   "fy2007_claims": 20993,
+   "fy2010_claims": 23784,
+   "pct_change": 13.3
+  },
+  {
+   "state": "PA",
+   "region": "PHL",
+   "fy2007_claims": 102055,
+   "fy2010_claims": 115408,
+   "pct_change": 13.1
+  },
+  {
+   "state": "NE",
+   "region": "KCM",
+   "fy2007_claims": 10409,
+   "fy2010_claims": 11700,
+   "pct_change": 12.4
+  },
+  {
+   "state": "KS",
+   "region": "KCM",
+   "fy2007_claims": 17778,
+   "fy2010_claims": 19690,
+   "pct_change": 10.8
+  },
+  {
+   "state": "OH",
+   "region": "CHI",
+   "fy2007_claims": 98092,
+   "fy2010_claims": 108494,
+   "pct_change": 10.6
+  },
+  {
+   "state": "MI",
+   "region": "CHI",
+   "fy2007_claims": 90158,
+   "fy2010_claims": 98215,
+   "pct_change": 8.9
+  },
+  {
+   "state": "MS",
+   "region": "ATL",
+   "fy2007_claims": 38664,
+   "fy2010_claims": 41881,
+   "pct_change": 8.3
+  },
+  {
+   "state": "ND",
+   "region": "DEN",
+   "fy2007_claims": 3305,
+   "fy2010_claims": 3578,
+   "pct_change": 8.3
+  },
+  {
+   "state": "VA",
+   "region": "PHL",
+   "fy2007_claims": 45813,
+   "fy2010_claims": 49282,
+   "pct_change": 7.6
+  },
+  {
+   "state": "MD",
+   "region": "PHL",
+   "fy2007_claims": 34312,
+   "fy2010_claims": 34521,
+   "pct_change": 0.6
+  }
+ ],
+ "approval_rank_2010": [
+  {
+   "state": "PR",
+   "region": "NYC",
+   "adult_determinations": 21848,
+   "adult_approval_pct": 63.4,
+   "rank_high_to_low": 1
+  },
+  {
+   "state": "NH",
+   "region": "BOS",
+   "adult_determinations": 10745,
+   "adult_approval_pct": 49.4,
+   "rank_high_to_low": 2
+  },
+  {
+   "state": "WY",
+   "region": "DEN",
+   "adult_determinations": 3250,
+   "adult_approval_pct": 48.4,
+   "rank_high_to_low": 3
+  },
+  {
+   "state": "DC",
+   "region": "PHL",
+   "adult_determinations": 8989,
+   "adult_approval_pct": 46.9,
+   "rank_high_to_low": 4
+  },
+  {
+   "state": "HI",
+   "region": "SFO",
+   "adult_determinations": 7360,
+   "adult_approval_pct": 46.8,
+   "rank_high_to_low": 5
+  },
+  {
+   "state": "NJ",
+   "region": "NYC",
+   "adult_determinations": 45143,
+   "adult_approval_pct": 46.7,
+   "rank_high_to_low": 6
+  },
+  {
+   "state": "AK",
+   "region": "SEA",
+   "adult_determinations": 4109,
+   "adult_approval_pct": 46.4,
+   "rank_high_to_low": 7
+  },
+  {
+   "state": "VT",
+   "region": "BOS",
+   "adult_determinations": 5315,
+   "adult_approval_pct": 42.3,
+   "rank_high_to_low": 8
+  },
+  {
+   "state": "MA",
+   "region": "BOS",
+   "adult_determinations": 51287,
+   "adult_approval_pct": 42.3,
+   "rank_high_to_low": 9
+  },
+  {
+   "state": "DE",
+   "region": "PHL",
+   "adult_determinations": 5699,
+   "adult_approval_pct": 41.9,
+   "rank_high_to_low": 10
+  },
+  {
+   "state": "ND",
+   "region": "DEN",
+   "adult_determinations": 3541,
+   "adult_approval_pct": 41.8,
+   "rank_high_to_low": 11
+  },
+  {
+   "state": "NY",
+   "region": "NYC",
+   "adult_determinations": 141933,
+   "adult_approval_pct": 40.5,
+   "rank_high_to_low": 12
+  },
+  {
+   "state": "TX",
+   "region": "DAL",
+   "adult_determinations": 183394,
+   "adult_approval_pct": 40.1,
+   "rank_high_to_low": 13
+  },
+  {
+   "state": "VA",
+   "region": "PHL",
+   "adult_determinations": 49490,
+   "adult_approval_pct": 39.2,
+   "rank_high_to_low": 14
+  },
+  {
+   "state": "SD",
+   "region": "DEN",
+   "adult_determinations": 5202,
+   "adult_approval_pct": 38.7,
+   "rank_high_to_low": 15
+  },
+  {
+   "state": "NE",
+   "region": "KCM",
+   "adult_determinations": 11289,
+   "adult_approval_pct": 38.6,
+   "rank_high_to_low": 16
+  },
+  {
+   "state": "WA",
+   "region": "SEA",
+   "adult_determinations": 48862,
+   "adult_approval_pct": 38.3,
+   "rank_high_to_low": 17
+  },
+  {
+   "state": "WI",
+   "region": "CHI",
+   "adult_determinations": 39753,
+   "adult_approval_pct": 37.4,
+   "rank_high_to_low": 18
+  },
+  {
+   "state": "MT",
+   "region": "DEN",
+   "adult_determinations": 7308,
+   "adult_approval_pct": 36.9,
+   "rank_high_to_low": 19
+  },
+  {
+   "state": "UT",
+   "region": "DEN",
+   "adult_determinations": 11131,
+   "adult_approval_pct": 36.7,
+   "rank_high_to_low": 20
+  },
+  {
+   "state": "LA",
+   "region": "DAL",
+   "adult_determinations": 51754,
+   "adult_approval_pct": 36.5,
+   "rank_high_to_low": 21
+  },
+  {
+   "state": "NV",
+   "region": "SFO",
+   "adult_determinations": 15674,
+   "adult_approval_pct": 36.3,
+   "rank_high_to_low": 22
+  },
+  {
+   "state": "OR",
+   "region": "SEA",
+   "adult_determinations": 31386,
+   "adult_approval_pct": 36.0,
+   "rank_high_to_low": 23
+  },
+  {
+   "state": "MD",
+   "region": "PHL",
+   "adult_determinations": 37439,
+   "adult_approval_pct": 35.7,
+   "rank_high_to_low": 24
+  },
+  {
+   "state": "CO",
+   "region": "DEN",
+   "adult_determinations": 26377,
+   "adult_approval_pct": 35.6,
+   "rank_high_to_low": 25
+  },
+  {
+   "state": "MN",
+   "region": "CHI",
+   "adult_determinations": 35622,
+   "adult_approval_pct": 34.6,
+   "rank_high_to_low": 26
+  },
+  {
+   "state": "CA",
+   "region": "SFO",
+   "adult_determinations": 218599,
+   "adult_approval_pct": 34.5,
+   "rank_high_to_low": 27
+  },
+  {
+   "state": "KS",
+   "region": "KCM",
+   "adult_determinations": 16936,
+   "adult_approval_pct": 34.0,
+   "rank_high_to_low": 28
+  },
+  {
+   "state": "MI",
+   "region": "CHI",
+   "adult_determinations": 96783,
+   "adult_approval_pct": 33.9,
+   "rank_high_to_low": 29
+  },
+  {
+   "state": "IL",
+   "region": "CHI",
+   "adult_determinations": 91645,
+   "adult_approval_pct": 33.8,
+   "rank_high_to_low": 30
+  },
+  {
+   "state": "OK",
+   "region": "DAL",
+   "adult_determinations": 35325,
+   "adult_approval_pct": 33.7,
+   "rank_high_to_low": 31
+  },
+  {
+   "state": "RI",
+   "region": "BOS",
+   "adult_determinations": 10158,
+   "adult_approval_pct": 33.4,
+   "rank_high_to_low": 32
+  },
+  {
+   "state": "NM",
+   "region": "DAL",
+   "adult_determinations": 18314,
+   "adult_approval_pct": 32.9,
+   "rank_high_to_low": 33
+  },
+  {
+   "state": "IN",
+   "region": "CHI",
+   "adult_determinations": 63674,
+   "adult_approval_pct": 32.9,
+   "rank_high_to_low": 34
+  },
+  {
+   "state": "CT",
+   "region": "BOS",
+   "adult_determinations": 22891,
+   "adult_approval_pct": 32.6,
+   "rank_high_to_low": 35
+  },
+  {
+   "state": "PA",
+   "region": "PHL",
+   "adult_determinations": 112432,
+   "adult_approval_pct": 31.8,
+   "rank_high_to_low": 36
+  },
+  {
+   "state": "MO",
+   "region": "KCM",
+   "adult_determinations": 65202,
+   "adult_approval_pct": 31.7,
+   "rank_high_to_low": 37
+  },
+  {
+   "state": "FL",
+   "region": "ATL",
+   "adult_determinations": 173953,
+   "adult_approval_pct": 31.2,
+   "rank_high_to_low": 38
+  },
+  {
+   "state": "AR",
+   "region": "DAL",
+   "adult_determinations": 35828,
+   "adult_approval_pct": 31.1,
+   "rank_high_to_low": 39
+  },
+  {
+   "state": "ID",
+   "region": "SEA",
+   "adult_determinations": 12936,
+   "adult_approval_pct": 31.1,
+   "rank_high_to_low": 40
+  },
+  {
+   "state": "AL",
+   "region": "ATL",
+   "adult_determinations": 62300,
+   "adult_approval_pct": 31.0,
+   "rank_high_to_low": 41
+  },
+  {
+   "state": "OH",
+   "region": "CHI",
+   "adult_determinations": 109746,
+   "adult_approval_pct": 31.0,
+   "rank_high_to_low": 42
+  },
+  {
+   "state": "IA",
+   "region": "KCM",
+   "adult_determinations": 20840,
+   "adult_approval_pct": 30.9,
+   "rank_high_to_low": 43
+  },
+  {
+   "state": "SC",
+   "region": "ATL",
+   "adult_determinations": 44365,
+   "adult_approval_pct": 30.5,
+   "rank_high_to_low": 44
+  },
+  {
+   "state": "ME",
+   "region": "BOS",
+   "adult_determinations": 12800,
+   "adult_approval_pct": 30.1,
+   "rank_high_to_low": 45
+  },
+  {
+   "state": "AZ",
+   "region": "SFO",
+   "adult_determinations": 37681,
+   "adult_approval_pct": 28.6,
+   "rank_high_to_low": 46
+  },
+  {
+   "state": "KY",
+   "region": "ATL",
+   "adult_determinations": 57218,
+   "adult_approval_pct": 28.6,
+   "rank_high_to_low": 47
+  },
+  {
+   "state": "GA",
+   "region": "ATL",
+   "adult_determinations": 77052,
+   "adult_approval_pct": 28.4,
+   "rank_high_to_low": 48
+  },
+  {
+   "state": "NC",
+   "region": "ATL",
+   "adult_determinations": 87918,
+   "adult_approval_pct": 27.1,
+   "rank_high_to_low": 49
+  },
+  {
+   "state": "TN",
+   "region": "ATL",
+   "adult_determinations": 73552,
+   "adult_approval_pct": 24.9,
+   "rank_high_to_low": 50
+  },
+  {
+   "state": "WV",
+   "region": "PHL",
+   "adult_determinations": 26112,
+   "adult_approval_pct": 24.7,
+   "rank_high_to_low": 51
+  },
+  {
+   "state": "MS",
+   "region": "ATL",
+   "adult_determinations": 39223,
+   "adult_approval_pct": 24.1,
+   "rank_high_to_low": 52
+  }
+ ],
+ "pa_vs_region_vs_nation": [
+  {
+   "fiscal_year": 2001,
+   "pa_adult_approval_pct": 49.6,
+   "rest_of_region_adult_approval_pct": 38.7,
+   "us_adult_approval_pct": 39.1,
+   "pa_gap_vs_us_pts": 10.5,
+   "pa_claims_per_1000": 11.79,
+   "us_claims_per_1000": 11.02,
+   "pa_child_approval_pct": 56.9,
+   "us_child_approval_pct": 43.9
+  },
+  {
+   "fiscal_year": 2002,
+   "pa_adult_approval_pct": 44.9,
+   "rest_of_region_adult_approval_pct": 38.4,
+   "us_adult_approval_pct": 37.4,
+   "pa_gap_vs_us_pts": 7.5,
+   "pa_claims_per_1000": 12.52,
+   "us_claims_per_1000": 11.89,
+   "pa_child_approval_pct": 56.2,
+   "us_child_approval_pct": 43.5
+  },
+  {
+   "fiscal_year": 2003,
+   "pa_adult_approval_pct": 43.2,
+   "rest_of_region_adult_approval_pct": 35.2,
+   "us_adult_approval_pct": 35.7,
+   "pa_gap_vs_us_pts": 7.5,
+   "pa_claims_per_1000": 12.87,
+   "us_claims_per_1000": 12.19,
+   "pa_child_approval_pct": 53.9,
+   "us_child_approval_pct": 43.5
+  },
+  {
+   "fiscal_year": 2004,
+   "pa_adult_approval_pct": 40.5,
+   "rest_of_region_adult_approval_pct": 37.2,
+   "us_adult_approval_pct": 35.6,
+   "pa_gap_vs_us_pts": 4.9,
+   "pa_claims_per_1000": 13.8,
+   "us_claims_per_1000": 12.51,
+   "pa_child_approval_pct": 52.9,
+   "us_child_approval_pct": 43.0
+  },
+  {
+   "fiscal_year": 2005,
+   "pa_adult_approval_pct": 38.5,
+   "rest_of_region_adult_approval_pct": 38.8,
+   "us_adult_approval_pct": 34.7,
+   "pa_gap_vs_us_pts": 3.8,
+   "pa_claims_per_1000": 14.11,
+   "us_claims_per_1000": 12.08,
+   "pa_child_approval_pct": 53.8,
+   "us_child_approval_pct": 42.3
+  },
+  {
+   "fiscal_year": 2006,
+   "pa_adult_approval_pct": 38.5,
+   "rest_of_region_adult_approval_pct": 37.5,
+   "us_adult_approval_pct": 34.3,
+   "pa_gap_vs_us_pts": 4.2,
+   "pa_claims_per_1000": 14.25,
+   "us_claims_per_1000": 11.79,
+   "pa_child_approval_pct": 53.0,
+   "us_child_approval_pct": 41.7
+  },
+  {
+   "fiscal_year": 2007,
+   "pa_adult_approval_pct": 35.1,
+   "rest_of_region_adult_approval_pct": 34.5,
+   "us_adult_approval_pct": 33.9,
+   "pa_gap_vs_us_pts": 1.2,
+   "pa_claims_per_1000": 14.11,
+   "us_claims_per_1000": 11.71,
+   "pa_child_approval_pct": 48.6,
+   "us_child_approval_pct": 40.8
+  },
+  {
+   "fiscal_year": 2008,
+   "pa_adult_approval_pct": 34.1,
+   "rest_of_region_adult_approval_pct": 36.0,
+   "us_adult_approval_pct": 35.1,
+   "pa_gap_vs_us_pts": -1.0,
+   "pa_claims_per_1000": 13.98,
+   "us_claims_per_1000": 11.94,
+   "pa_child_approval_pct": 50.3,
+   "us_child_approval_pct": 42.2
+  },
+  {
+   "fiscal_year": 2009,
+   "pa_adult_approval_pct": 32.5,
+   "rest_of_region_adult_approval_pct": 36.4,
+   "us_adult_approval_pct": 35.7,
+   "pa_gap_vs_us_pts": -3.2,
+   "pa_claims_per_1000": 15.14,
+   "us_claims_per_1000": 13.61,
+   "pa_child_approval_pct": 48.4,
+   "us_child_approval_pct": 43.0
+  },
+  {
+   "fiscal_year": 2010,
+   "pa_adult_approval_pct": 31.8,
+   "rest_of_region_adult_approval_pct": 35.9,
+   "us_adult_approval_pct": 34.3,
+   "pa_gap_vs_us_pts": -2.5,
+   "pa_claims_per_1000": 15.6,
+   "us_claims_per_1000": 14.05,
+   "pa_child_approval_pct": 47.1,
+   "us_child_approval_pct": 41.2
+  }
+ ],
+ "approval_change_2001_2010": [
+  {
+   "state": "AZ",
+   "fy2001_pct": 51.7,
+   "fy2010_pct": 28.6,
+   "change_pts": -23.1
+  },
+  {
+   "state": "NV",
+   "fy2001_pct": 56.0,
+   "fy2010_pct": 36.3,
+   "change_pts": -19.8
+  },
+  {
+   "state": "PA",
+   "fy2001_pct": 49.6,
+   "fy2010_pct": 31.8,
+   "change_pts": -17.8
+  },
+  {
+   "state": "NH",
+   "fy2001_pct": 66.2,
+   "fy2010_pct": 49.4,
+   "change_pts": -16.8
+  },
+  {
+   "state": "MN",
+   "fy2001_pct": 49.6,
+   "fy2010_pct": 34.6,
+   "change_pts": -15.0
+  },
+  {
+   "state": "RI",
+   "fy2001_pct": 47.7,
+   "fy2010_pct": 33.4,
+   "change_pts": -14.3
+  },
+  {
+   "state": "CT",
+   "fy2001_pct": 44.9,
+   "fy2010_pct": 32.6,
+   "change_pts": -12.3
+  },
+  {
+   "state": "ME",
+   "fy2001_pct": 41.6,
+   "fy2010_pct": 30.1,
+   "change_pts": -11.5
+  },
+  {
+   "state": "IA",
+   "fy2001_pct": 42.3,
+   "fy2010_pct": 30.9,
+   "change_pts": -11.4
+  },
+  {
+   "state": "DE",
+   "fy2001_pct": 52.7,
+   "fy2010_pct": 41.9,
+   "change_pts": -10.8
+  },
+  {
+   "state": "CA",
+   "fy2001_pct": 43.8,
+   "fy2010_pct": 34.5,
+   "change_pts": -9.3
+  },
+  {
+   "state": "AL",
+   "fy2001_pct": 39.2,
+   "fy2010_pct": 31.0,
+   "change_pts": -8.2
+  },
+  {
+   "state": "ID",
+   "fy2001_pct": 39.2,
+   "fy2010_pct": 31.1,
+   "change_pts": -8.1
+  },
+  {
+   "state": "MI",
+   "fy2001_pct": 41.4,
+   "fy2010_pct": 33.9,
+   "change_pts": -7.6
+  },
+  {
+   "state": "MO",
+   "fy2001_pct": 38.9,
+   "fy2010_pct": 31.7,
+   "change_pts": -7.2
+  },
+  {
+   "state": "NM",
+   "fy2001_pct": 39.6,
+   "fy2010_pct": 32.9,
+   "change_pts": -6.7
+  },
+  {
+   "state": "NC",
+   "fy2001_pct": 33.7,
+   "fy2010_pct": 27.1,
+   "change_pts": -6.6
+  },
+  {
+   "state": "WV",
+   "fy2001_pct": 30.7,
+   "fy2010_pct": 24.7,
+   "change_pts": -6.0
+  },
+  {
+   "state": "IL",
+   "fy2001_pct": 39.7,
+   "fy2010_pct": 33.8,
+   "change_pts": -5.9
+  },
+  {
+   "state": "FL",
+   "fy2001_pct": 36.7,
+   "fy2010_pct": 31.2,
+   "change_pts": -5.5
+  },
+  {
+   "state": "MS",
+   "fy2001_pct": 29.3,
+   "fy2010_pct": 24.1,
+   "change_pts": -5.3
+  },
+  {
+   "state": "HI",
+   "fy2001_pct": 51.9,
+   "fy2010_pct": 46.8,
+   "change_pts": -5.1
+  },
+  {
+   "state": "SC",
+   "fy2001_pct": 35.3,
+   "fy2010_pct": 30.5,
+   "change_pts": -4.8
+  },
+  {
+   "state": "VT",
+   "fy2001_pct": 46.6,
+   "fy2010_pct": 42.3,
+   "change_pts": -4.3
+  },
+  {
+   "state": "WI",
+   "fy2001_pct": 41.2,
+   "fy2010_pct": 37.4,
+   "change_pts": -3.8
+  },
+  {
+   "state": "NY",
+   "fy2001_pct": 43.7,
+   "fy2010_pct": 40.5,
+   "change_pts": -3.2
+  },
+  {
+   "state": "WA",
+   "fy2001_pct": 41.4,
+   "fy2010_pct": 38.3,
+   "change_pts": -3.1
+  },
+  {
+   "state": "GA",
+   "fy2001_pct": 31.5,
+   "fy2010_pct": 28.4,
+   "change_pts": -3.0
+  },
+  {
+   "state": "DC",
+   "fy2001_pct": 49.8,
+   "fy2010_pct": 46.9,
+   "change_pts": -2.9
+  },
+  {
+   "state": "MD",
+   "fy2001_pct": 38.6,
+   "fy2010_pct": 35.7,
+   "change_pts": -2.9
+  },
+  {
+   "state": "OH",
+   "fy2001_pct": 33.6,
+   "fy2010_pct": 31.0,
+   "change_pts": -2.6
+  },
+  {
+   "state": "MA",
+   "fy2001_pct": 44.8,
+   "fy2010_pct": 42.3,
+   "change_pts": -2.5
+  },
+  {
+   "state": "OR",
+   "fy2001_pct": 38.1,
+   "fy2010_pct": 36.0,
+   "change_pts": -2.1
+  },
+  {
+   "state": "CO",
+   "fy2001_pct": 37.2,
+   "fy2010_pct": 35.6,
+   "change_pts": -1.6
+  },
+  {
+   "state": "VA",
+   "fy2001_pct": 40.7,
+   "fy2010_pct": 39.2,
+   "change_pts": -1.5
+  },
+  {
+   "state": "IN",
+   "fy2001_pct": 34.1,
+   "fy2010_pct": 32.9,
+   "change_pts": -1.2
+  },
+  {
+   "state": "KY",
+   "fy2001_pct": 29.7,
+   "fy2010_pct": 28.6,
+   "change_pts": -1.2
+  },
+  {
+   "state": "TN",
+   "fy2001_pct": 25.7,
+   "fy2010_pct": 24.9,
+   "change_pts": -0.9
+  },
+  {
+   "state": "AR",
+   "fy2001_pct": 31.9,
+   "fy2010_pct": 31.1,
+   "change_pts": -0.8
+  },
+  {
+   "state": "NJ",
+   "fy2001_pct": 47.5,
+   "fy2010_pct": 46.7,
+   "change_pts": -0.8
+  },
+  {
+   "state": "OK",
+   "fy2001_pct": 34.2,
+   "fy2010_pct": 33.7,
+   "change_pts": -0.6
+  },
+  {
+   "state": "AK",
+   "fy2001_pct": 46.7,
+   "fy2010_pct": 46.4,
+   "change_pts": -0.3
+  },
+  {
+   "state": "KS",
+   "fy2001_pct": 33.2,
+   "fy2010_pct": 34.0,
+   "change_pts": 0.8
+  },
+  {
+   "state": "LA",
+   "fy2001_pct": 35.4,
+   "fy2010_pct": 36.5,
+   "change_pts": 1.1
+  },
+  {
+   "state": "NE",
+   "fy2001_pct": 36.6,
+   "fy2010_pct": 38.6,
+   "change_pts": 2.0
+  },
+  {
+   "state": "UT",
+   "fy2001_pct": 33.2,
+   "fy2010_pct": 36.7,
+   "change_pts": 3.5
+  },
+  {
+   "state": "TX",
+   "fy2001_pct": 36.0,
+   "fy2010_pct": 40.1,
+   "change_pts": 4.1
+  },
+  {
+   "state": "SD",
+   "fy2001_pct": 34.4,
+   "fy2010_pct": 38.7,
+   "change_pts": 4.3
+  },
+  {
+   "state": "MT",
+   "fy2001_pct": 32.2,
+   "fy2010_pct": 36.9,
+   "change_pts": 4.7
+  },
+  {
+   "state": "ND",
+   "fy2001_pct": 35.1,
+   "fy2010_pct": 41.8,
+   "change_pts": 6.7
+  },
+  {
+   "state": "WY",
+   "fy2001_pct": 31.2,
+   "fy2010_pct": 48.4,
+   "change_pts": 17.2
+  },
+  {
+   "state": "PR",
+   "fy2001_pct": 34.6,
+   "fy2010_pct": 63.4,
+   "change_pts": 28.8
+  }
+ ]
+}

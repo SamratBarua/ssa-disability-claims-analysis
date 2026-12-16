@@ -1,0 +1,380 @@
+{
+ "rows": [
+  {
+   "state": "PR",
+   "region": "NYC",
+   "adult_determinations": 21848,
+   "adult_approval_pct": 63.4,
+   "rank_high_to_low": 1
+  },
+  {
+   "state": "NH",
+   "region": "BOS",
+   "adult_determinations": 10745,
+   "adult_approval_pct": 49.4,
+   "rank_high_to_low": 2
+  },
+  {
+   "state": "WY",
+   "region": "DEN",
+   "adult_determinations": 3250,
+   "adult_approval_pct": 48.4,
+   "rank_high_to_low": 3
+  },
+  {
+   "state": "DC",
+   "region": "PHL",
+   "adult_determinations": 8989,
+   "adult_approval_pct": 46.9,
+   "rank_high_to_low": 4
+  },
+  {
+   "state": "HI",
+   "region": "SFO",
+   "adult_determinations": 7360,
+   "adult_approval_pct": 46.8,
+   "rank_high_to_low": 5
+  },
+  {
+   "state": "NJ",
+   "region": "NYC",
+   "adult_determinations": 45143,
+   "adult_approval_pct": 46.7,
+   "rank_high_to_low": 6
+  },
+  {
+   "state": "AK",
+   "region": "SEA",
+   "adult_determinations": 4109,
+   "adult_approval_pct": 46.4,
+   "rank_high_to_low": 7
+  },
+  {
+   "state": "VT",
+   "region": "BOS",
+   "adult_determinations": 5315,
+   "adult_approval_pct": 42.3,
+   "rank_high_to_low": 8
+  },
+  {
+   "state": "MA",
+   "region": "BOS",
+   "adult_determinations": 51287,
+   "adult_approval_pct": 42.3,
+   "rank_high_to_low": 9
+  },
+  {
+   "state": "DE",
+   "region": "PHL",
+   "adult_determinations": 5699,
+   "adult_approval_pct": 41.9,
+   "rank_high_to_low": 10
+  },
+  {
+   "state": "ND",
+   "region": "DEN",
+   "adult_determinations": 3541,
+   "adult_approval_pct": 41.8,
+   "rank_high_to_low": 11
+  },
+  {
+   "state": "NY",
+   "region": "NYC",
+   "adult_determinations": 141933,
+   "adult_approval_pct": 40.5,
+   "rank_high_to_low": 12
+  },
+  {
+   "state": "TX",
+   "region": "DAL",
+   "adult_determinations": 183394,
+   "adult_approval_pct": 40.1,
+   "rank_high_to_low": 13
+  },
+  {
+   "state": "VA",
+   "region": "PHL",
+   "adult_determinations": 49490,
+   "adult_approval_pct": 39.2,
+   "rank_high_to_low": 14
+  },
+  {
+   "state": "SD",
+   "region": "DEN",
+   "adult_determinations": 5202,
+   "adult_approval_pct": 38.7,
+   "rank_high_to_low": 15
+  },
+  {
+   "state": "NE",
+   "region": "KCM",
+   "adult_determinations": 11289,
+   "adult_approval_pct": 38.6,
+   "rank_high_to_low": 16
+  },
+  {
+   "state": "WA",
+   "region": "SEA",
+   "adult_determinations": 48862,
+   "adult_approval_pct": 38.3,
+   "rank_high_to_low": 17
+  },
+  {
+   "state": "WI",
+   "region": "CHI",
+   "adult_determinations": 39753,
+   "adult_approval_pct": 37.4,
+   "rank_high_to_low": 18
+  },
+  {
+   "state": "MT",
+   "region": "DEN",
+   "adult_determinations": 7308,
+   "adult_approval_pct": 36.9,
+   "rank_high_to_low": 19
+  },
+  {
+   "state": "UT",
+   "region": "DEN",
+   "adult_determinations": 11131,
+   "adult_approval_pct": 36.7,
+   "rank_high_to_low": 20
+  },
+  {
+   "state": "LA",
+   "region": "DAL",
+   "adult_determinations": 51754,
+   "adult_approval_pct": 36.5,
+   "rank_high_to_low": 21
+  },
+  {
+   "state": "NV",
+   "region": "SFO",
+   "adult_determinations": 15674,
+   "adult_approval_pct": 36.3,
+   "rank_high_to_low": 22
+  },
+  {
+   "state": "OR",
+   "region": "SEA",
+   "adult_determinations": 31386,
+   "adult_approval_pct": 36.0,
+   "rank_high_to_low": 23
+  },
+  {
+   "state": "MD",
+   "region": "PHL",
+   "adult_determinations": 37439,
+   "adult_approval_pct": 35.7,
+   "rank_high_to_low": 24
+  },
+  {
+   "state": "CO",
+   "region": "DEN",
+   "adult_determinations": 26377,
+   "adult_approval_pct": 35.6,
+   "rank_high_to_low": 25
+  },
+  {
+   "state": "MN",
+   "region": "CHI",
+   "adult_determinations": 35622,
+   "adult_approval_pct": 34.6,
+   "rank_high_to_low": 26
+  },
+  {
+   "state": "CA",
+   "region": "SFO",
+   "adult_determinations": 218599,
+   "adult_approval_pct": 34.5,
+   "rank_high_to_low": 27
+  },
+  {
+   "state": "KS",
+   "region": "KCM",
+   "adult_determinations": 16936,
+   "adult_approval_pct": 34.0,
+   "rank_high_to_low": 28
+  },
+  {
+   "state": "MI",
+   "region": "CHI",
+   "adult_determinations": 96783,
+   "adult_approval_pct": 33.9,
+   "rank_high_to_low": 29
+  },
+  {
+   "state": "IL",
+   "region": "CHI",
+   "adult_determinations": 91645,
+   "adult_approval_pct": 33.8,
+   "rank_high_to_low": 30
+  },
+  {
+   "state": "OK",
+   "region": "DAL",
+   "adult_determinations": 35325,
+   "adult_approval_pct": 33.7,
+   "rank_high_to_low": 31
+  },
+  {
+   "state": "RI",
+   "region": "BOS",
+   "adult_determinations": 10158,
+   "adult_approval_pct": 33.4,
+   "rank_high_to_low": 32
+  },
+  {
+   "state": "NM",
+   "region": "DAL",
+   "adult_determinations": 18314,
+   "adult_approval_pct": 32.9,
+   "rank_high_to_low": 33
+  },
+  {
+   "state": "IN",
+   "region": "CHI",
+   "adult_determinations": 63674,
+   "adult_approval_pct": 32.9,
+   "rank_high_to_low": 34
+  },
+  {
+   "state": "CT",
+   "region": "BOS",
+   "adult_determinations": 22891,
+   "adult_approval_pct": 32.6,
+   "rank_high_to_low": 35
+  },
+  {
+   "state": "PA",
+   "region": "PHL",
+   "adult_determinations": 112432,
+   "adult_approval_pct": 31.8,
+   "rank_high_to_low": 36
+  },
+  {
+   "state": "MO",
+   "region": "KCM",
+   "adult_determinations": 65202,
+   "adult_approval_pct": 31.7,
+   "rank_high_to_low": 37
+  },
+  {
+   "state": "FL",
+   "region": "ATL",
+   "adult_determinations": 173953,
+   "adult_approval_pct": 31.2,
+   "rank_high_to_low": 38
+  },
+  {
+   "state": "AR",
+   "region": "DAL",
+   "adult_determinations": 35828,
+   "adult_approval_pct": 31.1,
+   "rank_high_to_low": 39
+  },
+  {
+   "state": "ID",
+   "region": "SEA",
+   "adult_determinations": 12936,
+   "adult_approval_pct": 31.1,
+   "rank_high_to_low": 40
+  },
+  {
+   "state": "AL",
+   "region": "ATL",
+   "adult_determinations": 62300,
+   "adult_approval_pct": 31.0,
+   "rank_high_to_low": 41
+  },
+  {
+   "state": "OH",
+   "region": "CHI",
+   "adult_determinations": 109746,
+   "adult_approval_pct": 31.0,
+   "rank_high_to_low": 42
+  },
+  {
+   "state": "IA",
+   "region": "KCM",
+   "adult_determinations": 20840,
+   "adult_approval_pct": 30.9,
+   "rank_high_to_low": 43
+  },
+  {
+   "state": "SC",
+   "region": "ATL",
+   "adult_determinations": 44365,
+   "adult_approval_pct": 30.5,
+   "rank_high_to_low": 44
+  },
+  {
+   "state": "ME",
+   "region": "BOS",
+   "adult_determinations": 12800,
+   "adult_approval_pct": 30.1,
+   "rank_high_to_low": 45
+  },
+  {
+   "state": "AZ",
+   "region": "SFO",
+   "adult_determinations": 37681,
+   "adult_approval_pct": 28.6,
+   "rank_high_to_low": 46
+  },
+  {
+   "state": "KY",
+   "region": "ATL",
+   "adult_determinations": 57218,
+   "adult_approval_pct": 28.6,
+   "rank_high_to_low": 47
+  },
+  {
+   "state": "GA",
+   "region": "ATL",
+   "adult_determinations": 77052,
+   "adult_approval_pct": 28.4,
+   "rank_high_to_low": 48
+  },
+  {
+   "state": "NC",
+   "region": "ATL",
+   "adult_determinations": 87918,
+   "adult_approval_pct": 27.1,
+   "rank_high_to_low": 49
+  },
+  {
+   "state": "TN",
+   "region": "ATL",
+   "adult_determinations": 73552,
+   "adult_approval_pct": 24.9,
+   "rank_high_to_low": 50
+  },
+  {
+   "state": "WV",
+   "region": "PHL",
+   "adult_determinations": 26112,
+   "adult_approval_pct": 24.7,
+   "rank_high_to_low": 51
+  },
+  {
+   "state": "MS",
+   "region": "ATL",
+   "adult_determinations": 39223,
+   "adult_approval_pct": 24.1,
+   "rank_high_to_low": 52
+  }
+ ],
+ "meta": [
+  {
+   "label": "analysis.sql",
+   "value": "SELECT state, region, adult_determinations,\n       ROUND(100.0 * adult_favorable / adult_determinations, 1) AS adult_approval_pct,\n       RANK() OVER (ORDER BY 1.0 * adult_favorable / adult_determinations DESC) AS rank_high_to_low\nFROM workload\nWHERE fiscal_year = 2010\nORDER BY adult_approval_pct DESC;",
+   "type": "code",
+   "lang": "sql"
+  },
+  {
+   "label": "Input",
+   "value": "SSA State Agency Fiscal Year Workload Data (SSA-SA-FYWL.csv), FY2001-FY2010, cleaned by scripts/01_clean.py"
+  }
+ ]
+}

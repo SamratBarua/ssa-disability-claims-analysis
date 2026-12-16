@@ -1,0 +1,116 @@
+{
+ "rows": [
+  {
+   "fiscal_year": 2001,
+   "adult_claims_received": 1879883,
+   "child_claims_received": 354360,
+   "decisions_made": 2109682,
+   "approvals": 841237,
+   "adult_approval_pct": 39.1,
+   "child_approval_pct": 43.9,
+   "adult_claims_per_1000": 11.02
+  },
+  {
+   "fiscal_year": 2002,
+   "adult_claims_received": 2051349,
+   "child_claims_received": 385831,
+   "decisions_made": 2327325,
+   "approvals": 893588,
+   "adult_approval_pct": 37.4,
+   "child_approval_pct": 43.5,
+   "adult_claims_per_1000": 11.89
+  },
+  {
+   "fiscal_year": 2003,
+   "adult_claims_received": 2123714,
+   "child_claims_received": 407418,
+   "decisions_made": 2477131,
+   "approvals": 914768,
+   "adult_approval_pct": 35.7,
+   "child_approval_pct": 43.5,
+   "adult_claims_per_1000": 12.19
+  },
+  {
+   "fiscal_year": 2004,
+   "adult_claims_received": 2201987,
+   "child_claims_received": 423420,
+   "decisions_made": 2517846,
+   "approvals": 925904,
+   "adult_approval_pct": 35.6,
+   "child_approval_pct": 43.0,
+   "adult_claims_per_1000": 12.51
+  },
+  {
+   "fiscal_year": 2005,
+   "adult_claims_received": 2146710,
+   "child_claims_received": 413111,
+   "decisions_made": 2561343,
+   "approvals": 921108,
+   "adult_approval_pct": 34.7,
+   "child_approval_pct": 42.3,
+   "adult_claims_per_1000": 12.08
+  },
+  {
+   "fiscal_year": 2006,
+   "adult_claims_received": 2117155,
+   "child_claims_received": 403429,
+   "decisions_made": 2478067,
+   "approvals": 878584,
+   "adult_approval_pct": 34.3,
+   "child_approval_pct": 41.7,
+   "adult_claims_per_1000": 11.79
+  },
+  {
+   "fiscal_year": 2007,
+   "adult_claims_received": 2122717,
+   "child_claims_received": 408320,
+   "decisions_made": 2472879,
+   "approvals": 866044,
+   "adult_approval_pct": 33.9,
+   "child_approval_pct": 40.8,
+   "adult_claims_per_1000": 11.71
+  },
+  {
+   "fiscal_year": 2008,
+   "adult_claims_received": 2182493,
+   "child_claims_received": 415677,
+   "decisions_made": 2525626,
+   "approvals": 914837,
+   "adult_approval_pct": 35.1,
+   "child_approval_pct": 42.2,
+   "adult_claims_per_1000": 11.94
+  },
+  {
+   "fiscal_year": 2009,
+   "adult_claims_received": 2503464,
+   "child_claims_received": 471965,
+   "decisions_made": 2678835,
+   "approvals": 987789,
+   "adult_approval_pct": 35.7,
+   "child_approval_pct": 43.0,
+   "adult_claims_per_1000": 13.61
+  },
+  {
+   "fiscal_year": 2010,
+   "adult_claims_received": 2600695,
+   "child_claims_received": 485665,
+   "decisions_made": 2960283,
+   "approvals": 1046947,
+   "adult_approval_pct": 34.3,
+   "child_approval_pct": 41.2,
+   "adult_claims_per_1000": 14.05
+  }
+ ],
+ "meta": [
+  {
+   "label": "analysis.sql",
+   "value": "SELECT fiscal_year,\n       SUM(adult_receipts)                    AS adult_claims_received,\n       SUM(child_receipts)                    AS child_claims_received,\n       SUM(all_determinations)                AS decisions_made,\n       SUM(all_favorable)                     AS approvals,\n       ROUND(100.0 * SUM(adult_favorable) / SUM(adult_determinations), 1) AS adult_approval_pct,\n       ROUND(100.0 * SUM(child_favorable) / SUM(child_determinations), 1) AS child_approval_pct,\n       ROUND(1000.0 * SUM(adult_receipts) / SUM(eligible_adult_pop), 2)    AS adult_claims_per_1000\nFROM workload\nGROUP BY fiscal_year\nORDER BY fiscal_year;",
+   "type": "code",
+   "lang": "sql"
+  },
+  {
+   "label": "Input",
+   "value": "SSA State Agency Fiscal Year Workload Data (SSA-SA-FYWL.csv), FY2001-FY2010, cleaned by scripts/01_clean.py"
+  }
+ ]
+}

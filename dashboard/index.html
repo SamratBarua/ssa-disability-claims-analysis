@@ -1,0 +1,311 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ssa{display:grid;gap:var(--cds-gap-lg);color:var(--color-fg);font-family:var(--font-anthropic-sans)}
+.ssa h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.15;margin:0}
+.ssa .lede{margin:var(--cds-gap-sm) 0 0;max-width:72ch;color:var(--color-fg)}
+.ssa .byline{margin:var(--cds-gap-xs) 0 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ssa .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:var(--cds-gap-md)}
+.ssa .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.ssa .k-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.ssa .k-val{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin:6px 0 4px;line-height:1.1}
+.ssa .k-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.ssa .good{color:var(--color-ok)}.ssa .bad{color:var(--color-bad)}
+.ssa .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:var(--cds-gap-md)}
+.ssa h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.ssa .sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-sm);max-width:70ch}
+.ssa .chart{position:relative;min-height:280px}
+.ssa .chart.tall{min-height:820px}
+.ssa .chart.mid{min-height:300px}
+.ssa svg{display:block;overflow:visible}
+.ssa .axis text,.ssa .lbl{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.ssa .axis path,.ssa .axis line{stroke:var(--cds-chart-axis)}
+.ssa .gridl line{stroke:var(--cds-chart-grid)}
+.ssa .gridl path{display:none}
+.ssa .val{fill:var(--color-fg);font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ssa .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 8px;font-size:var(--cds-font-size-caption);line-height:1.4;white-space:nowrap;z-index:3;color:var(--color-fg)}
+.ssa .tip .m{color:var(--cds-text-secondary)}
+.ssa .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0 0 6px;padding:0;list-style:none}
+.ssa .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ssa .err{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);padding:var(--cds-pad-md) 0}
+.ssa details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.ssa .scroll{overflow-x:auto;margin-top:var(--cds-gap-sm)}
+.ssa table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:var(--cds-font-size-caption)}
+.ssa th,.ssa td{padding:6px 8px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
+.ssa th:first-child,.ssa td:first-child{text-align:left}
+.ssa th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.ssa .notes p,.ssa .notes li{max-width:72ch;font-size:var(--cds-font-size-body)}
+.ssa .notes ul{padding-left:1.2em}
+</style>
+
+<div class="ssa">
+  <header id="top">
+    <h1>When the economy crashed, disability claims surged and approval depended on where you filed</h1>
+    <p class="lede" id="takeaway">Adult disability claims to state agencies rose <b data-draw="surge" data-source="claims_change" class="dash-skeleton">—</b>% from FY2007 to FY2010. Approval rates ranged roughly two to one between states, and Pennsylvania went from <b data-draw="pagap01" data-source="pa" data-field="pa_gap_vs_us_pts" data-where="fiscal_year=2001" class="dash-skeleton">—</b> points above the national approval rate in FY2001 to <b data-draw="pagap10" data-source="pa" data-field="pa_gap_vs_us_pts" data-where="fiscal_year=2010" class="dash-skeleton">—</b> points versus the nation in FY2010.</p>
+    <p class="byline">Social Security Administration, State Agency Fiscal Year Workload Data, FY2001 to FY2010. Analysis by Samrat Barua.</p>
+  </header>
+
+  <section class="kpis" id="kpis">
+    <div class="card" id="kpi-claims" data-embeddable>
+      <p class="k-label">Adult claims received, FY2010</p>
+      <p class="k-val" data-draw="k_claims" data-source="national" data-field="adult_claims_received" data-where="fiscal_year=2010">—</p>
+      <p class="k-note"><span data-draw="k_claims_chg" data-source="claims_change" class="bad">—</span> vs FY2007, before the recession</p>
+    </div>
+    <div class="card" id="kpi-approval" data-embeddable>
+      <p class="k-label">National adult approval rate, FY2010</p>
+      <p class="k-val" data-draw="k_appr" data-source="national" data-field="adult_approval_pct" data-where="fiscal_year=2010">—</p>
+      <p class="k-note">Down from <span data-draw="k_appr01" data-source="national" data-field="adult_approval_pct" data-where="fiscal_year=2001">—</span> in FY2001</p>
+    </div>
+    <div class="card" id="kpi-pa" data-embeddable>
+      <p class="k-label">Pennsylvania approval vs US, FY2010</p>
+      <p class="k-val" data-draw="k_pa" data-source="pa" data-field="pa_gap_vs_us_pts" data-where="fiscal_year=2010">—</p>
+      <p class="k-note">Points versus the national rate; it was <span data-draw="k_pa01" data-source="pa" data-field="pa_gap_vs_us_pts" data-where="fiscal_year=2001">—</span> in FY2001</p>
+    </div>
+    <div class="card" id="kpi-spread" data-embeddable>
+      <p class="k-label">Lowest and highest state approval, FY2010</p>
+      <p class="k-val" data-draw="k_spread" data-source="approval">—</p>
+      <p class="k-note"><span data-draw="k_spread_names" data-source="approval">—</span>, adult approval among the 50 states and DC</p>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="card" id="claims-trend" data-embeddable>
+      <h2>Adult claims jumped once the recession hit</h2>
+      <p class="sub">Adult disability claims received by state agencies each fiscal year. Shaded years are the Great Recession (FY2008 to FY2009).</p>
+      <div class="chart" data-draw="claims" data-source="national"></div>
+    </div>
+    <div class="card" id="pa-trend" data-embeddable>
+      <h2>Pennsylvania slid from well above the nation to below it</h2>
+      <p class="sub">Adult approval rate: Pennsylvania, the rest of SSA's Philadelphia region (DC, DE, MD, VA, WV), and the US.</p>
+      <ul class="legend" aria-hidden="true">
+        <li><span class="sw" data-sw="0"></span>Pennsylvania</li>
+        <li><span class="sw" data-sw="1"></span>Rest of Philadelphia region</li>
+        <li><span class="sw" data-sw="2"></span>United States</li>
+      </ul>
+      <div class="chart" data-draw="patrend" data-source="pa"></div>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="card" id="state-approval" data-embeddable>
+      <h2>Approval odds ranged about two to one by state</h2>
+      <p class="sub">Adult approval rate by state agency, FY2010, highest first. Pennsylvania is highlighted; the dashed line is the national rate. Puerto Rico runs high partly because SSI does not cover it.</p>
+      <div class="chart tall" data-draw="approval" data-source="approval national"></div>
+    </div>
+    <div class="card" id="surge-states" data-embeddable>
+      <h2>Where claims rose fastest, FY2007 to FY2010</h2>
+      <p class="sub">Change in adult claims received, the 12 fastest-growing state agencies plus Pennsylvania. The dashed line is the national change. DC's tripling is unusual and may reflect a shift in which office handled claims, so read it with care.</p>
+      <div class="chart mid" data-draw="surge_chart" data-source="surge claims_change"></div>
+    </div>
+  </section>
+
+  <details class="card" id="national-table">
+    <summary>National numbers by year</summary>
+    <div class="scroll">
+      <table data-source="national" data-row-key="fiscal_year">
+        <thead><tr>
+          <th data-field="fiscal_year">Fiscal year</th>
+          <th data-field="adult_claims_received">Adult claims</th>
+          <th data-field="child_claims_received">Child claims</th>
+          <th data-field="decisions_made">Decisions</th>
+          <th data-field="approvals">Approvals</th>
+          <th data-field="adult_approval_pct">Adult approval %</th>
+          <th data-field="adult_claims_per_1000">Adult claims per 1,000</th>
+        </tr></thead>
+        <tbody data-draw="ntable"></tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="card notes" id="method">
+    <summary>How this was built, and what to keep in mind</summary>
+    <p>The data is SSA's State Agency Fiscal Year Workload Data: one row per state Disability Determination Services agency per fiscal year, covering initial adult and child disability claims received and decided. I combined FY2001 to FY2010 (520 rows), removed thousands separators, and checked that adult plus child decisions and approvals add up to each row's totals and that recomputed approval rates match the file. Every check passed. The analysis runs in SQLite; Sources beside this page shows the SQL behind each chart.</p>
+    <ul>
+      <li>Counts are by the state agency that handled a claim, which is usually but not always the claimant's state.</li>
+      <li>"Approval rate" here is favorable initial decisions divided by all initial decisions. Appeals are not included.</li>
+      <li>In the FY2010 rows the file's own percentage columns repeat FY2009's values, so every rate on this page is recomputed from the counts.</li>
+      <li>Puerto Rico has no SSI program, so it has few child claims and its adult rate is not comparable with the states.</li>
+      <li>SSA's file continues past FY2010; this project covers the ten years that include the Great Recession.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+{
+  const pct1 = (v) => (+v).toFixed(1) + '%';
+  const comma = d3.format(',');
+  const signed = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(+v).toFixed(1);
+  const NAMES = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',PR:'Puerto Rico',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+
+  dash.calc('claims_change', {
+    inputs: ['national'],
+    title: 'Adult claims change, FY2007 to FY2010',
+    description: 'Percent change in adult claims received nationally from FY2007 to FY2010.',
+    fn: (national) => {
+      const a = national.find((r) => +r.fiscal_year === 2007), b = national.find((r) => +r.fiscal_year === 2010);
+      if (!a || !b) return null;
+      return Math.round((+b.adult_claims_received / +a.adult_claims_received - 1) * 1000) / 10;
+    }
+  });
+
+  for (const s of document.querySelectorAll('.ssa [data-sw]')) s.style.background = dash.colors[+s.dataset.sw];
+
+  const row = (id, year) => { const d = dash.data(id); return d.status === 'ok' ? d.data.find((r) => +r.fiscal_year === year) : null; };
+  const setText = (el, text) => { el.textContent = text; el.classList.toggle('dash-skeleton', text === '—' && dash.data(el.dataset.source.split(' ')[0]).status === 'loading'); };
+  const failMsg = (el, ids) => {
+    const st = ids.map((i) => dash.data(i).status);
+    el.replaceChildren();
+    if (st.includes('error') || st.includes('missing')) { const p = document.createElement('p'); p.className = 'err'; p.textContent = 'This chart could not load its data.'; el.append(p); }
+    return st.every((s) => s === 'ok');
+  };
+
+  dash.draw('surge', (el) => { const c = dash.data('claims_change'); setText(el, c.status === 'ok' && c.data != null ? (+c.data).toFixed(1) : '—'); });
+  dash.draw('pagap01', (el) => { const r = row('pa', 2001); setText(el, r ? Math.abs(+r.pa_gap_vs_us_pts).toFixed(1) : '—'); });
+  dash.draw('pagap10', (el) => { const r = row('pa', 2010); setText(el, r ? signed(r.pa_gap_vs_us_pts) : '—'); });
+  dash.draw('k_claims', (el) => { const r = row('national', 2010); setText(el, r ? comma(+r.adult_claims_received) : '—'); });
+  dash.draw('k_claims_chg', (el) => { const c = dash.data('claims_change'); setText(el, c.status === 'ok' && c.data != null ? signed(c.data) + '%' : '—'); });
+  dash.draw('k_appr', (el) => { const r = row('national', 2010); setText(el, r ? pct1(r.adult_approval_pct) : '—'); });
+  dash.draw('k_appr01', (el) => { const r = row('national', 2001); setText(el, r ? pct1(r.adult_approval_pct) : '—'); });
+  dash.draw('k_pa', (el) => { const r = row('pa', 2010); setText(el, r ? signed(r.pa_gap_vs_us_pts) : '—'); });
+  dash.draw('k_pa01', (el) => { const r = row('pa', 2001); setText(el, r ? signed(r.pa_gap_vs_us_pts) : '—'); });
+
+  dash.draw('k_spread', (el) => {
+    const d = dash.data('approval');
+    el.replaceChildren();
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const rows = d.data.filter((r) => r.state !== 'PR');
+    const lo = d3.least(rows, (r) => +r.adult_approval_pct), hi = d3.greatest(rows, (r) => +r.adult_approval_pct);
+    const mk = (r) => { const s = document.createElement('span'); s.dataset.source = 'approval'; s.dataset.field = 'adult_approval_pct'; s.dataset.where = 'state=' + encodeURIComponent(r.state); s.textContent = pct1(r.adult_approval_pct); return s; };
+    el.append(mk(lo), ' to ', mk(hi));
+  });
+  dash.draw('k_spread_names', (el) => {
+    const d = dash.data('approval');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const rows = d.data.filter((r) => r.state !== 'PR');
+    const lo = d3.least(rows, (r) => +r.adult_approval_pct), hi = d3.greatest(rows, (r) => +r.adult_approval_pct);
+    el.textContent = (NAMES[lo.state] || lo.state) + ' to ' + (NAMES[hi.state] || hi.state);
+  });
+
+  function tipBox(el) { const t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.append(t); return t; }
+  function showTip(el, t, lines, px, py) {
+    t.replaceChildren(...lines.map(([a, b]) => { const d = document.createElement('div'); if (b == null) { d.textContent = a; d.style.fontWeight = '500'; } else { const s = document.createElement('span'); s.className = 'm'; s.textContent = a + ': '; d.append(s, b); } return d; }));
+    t.hidden = false;
+    const w = t.offsetWidth, W = el.clientWidth;
+    t.style.left = Math.max(0, Math.min(W - w, px + 12)) + 'px';
+    t.style.top = Math.max(0, py - t.offsetHeight - 8) + 'px';
+  }
+
+  function lineChart(el, rows, series, opt) {
+    const W = el.clientWidth || 600, H = 280, m = {t: 14, r: 14, b: 28, l: opt.left || 48};
+    const years = rows.map((r) => +r.fiscal_year);
+    const x = d3.scaleLinear().domain(d3.extent(years)).range([m.l, W - m.r]);
+    const vals = rows.flatMap((r) => series.map((s) => +r[s.key]));
+    const y = d3.scaleLinear().domain(opt.domain || [0, d3.max(vals) * 1.08]).nice().range([H - m.b, m.t]);
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', opt.aria);
+    if (opt.band) {
+      svg.append('rect').attr('x', x(opt.band[0])).attr('y', m.t).attr('width', x(opt.band[1]) - x(opt.band[0])).attr('height', H - m.b - m.t).style('fill', 'var(--cds-chart-muted)').style('opacity', 0.22);
+      svg.append('text').attr('class', 'lbl').attr('x', x(opt.band[0]) + 4).attr('y', m.t + 12).text('Recession');
+    }
+    svg.append('g').attr('class', 'gridl').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(opt.yFmt)).call((g) => g.select('.domain').remove());
+    const step = W < 520 ? 3 : 1;
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(years.filter((v, i) => i % step === 0 || i === years.length - 1)).tickFormat((d) => 'FY' + String(d).slice(2)));
+    if (opt.zero) svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    series.forEach((s) => {
+      svg.append('path').datum(rows).attr('fill', 'none').style('stroke', s.color).attr('stroke-width', 2).attr('d', d3.line().x((r) => x(+r.fiscal_year)).y((r) => y(+r[s.key])));
+      svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (r) => x(+r.fiscal_year)).attr('cy', (r) => y(+r[s.key])).attr('r', 4).style('fill', s.color).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+    });
+    const last = rows[rows.length - 1];
+    if (opt.endLabels) series.forEach((s) => svg.append('text').attr('class', 'val').attr('x', x(+last.fiscal_year)).attr('y', y(+last[s.key]) - 9).attr('text-anchor', 'end').text(opt.endFmt(+last[s.key])));
+    const cross = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)').attr('stroke-dasharray', '3 3').style('opacity', 0);
+    const tip = tipBox(el);
+    svg.append('rect').attr('x', m.l - 10).attr('y', 0).attr('width', W - m.l - m.r + 20).attr('height', H).style('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev);
+        const yr = Math.round(Math.max(years[0], Math.min(years[years.length - 1], x.invert(px))));
+        const r = rows.find((q) => +q.fiscal_year === yr);
+        cross.attr('x1', x(yr)).attr('x2', x(yr)).style('opacity', 1);
+        showTip(el, tip, [['Fiscal year ' + yr], ...series.map((s) => [s.label, opt.tipFmt(+r[s.key])])], x(yr), y(d3.max(series, (s) => +r[s.key])));
+      })
+      .on('pointerleave', () => { tip.hidden = true; cross.style('opacity', 0); });
+  }
+
+  function barChart(el, rows, opt) {
+    const W = el.clientWidth || 600, step = opt.step || 15, bh = Math.min(24, step - 4);
+    const m = {t: 22, r: 44, b: 8, l: opt.left || 34};
+    const H = m.t + rows.length * step + m.b;
+    const x = d3.scaleLinear().domain([0, opt.max || d3.max(rows, (r) => +r[opt.value]) * 1.05]).range([m.l, W - m.r]);
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', opt.aria);
+    const tip = tipBox(el);
+    const g = svg.selectAll('g.b').data(rows).join('g').attr('class', 'b').attr('transform', (r, i) => `translate(0,${m.t + i * step})`);
+    g.append('text').attr('class', 'lbl').attr('x', m.l - 6).attr('y', step / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((r) => r.state).style('font-weight', (r) => (r.state === 'PA' ? 600 : null));
+    g.append('rect').attr('x', m.l).attr('y', (step - bh) / 2).attr('height', bh).attr('rx', Math.min(4, bh / 2)).attr('width', (r) => Math.max(1, x(+r[opt.value]) - m.l))
+      .style('fill', (r) => (r.state === 'PA' ? dash.colors[0] : 'var(--cds-chart-muted)'));
+    g.filter((r, i) => r.state === 'PA' || i === 0 || i === rows.length - 1 || opt.allValues).append('text').attr('class', 'val').attr('x', (r) => x(+r[opt.value]) + 4).attr('y', step / 2).attr('dy', '0.35em').text((r) => opt.fmt(+r[opt.value]));
+    if (opt.ref != null) {
+      svg.append('line').attr('x1', x(opt.ref)).attr('x2', x(opt.ref)).attr('y1', m.t - 4).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-width', 1.5).attr('stroke-dasharray', '4 3');
+      svg.append('text').attr('class', 'lbl').attr('x', x(opt.ref)).attr('y', m.t - 8).attr('text-anchor', 'middle').text(opt.refLabel);
+    }
+    g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', step).style('fill', 'transparent')
+      .on('pointermove', (ev, r) => { const [px, py] = d3.pointer(ev, el); showTip(el, tip, opt.tip(r), px, py); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  }
+
+  dash.draw('claims', (el) => {
+    if (!failMsg(el, ['national'])) return;
+    lineChart(el, dash.data('national').data, [{key: 'adult_claims_received', label: 'Adult claims', color: dash.colors[0]}], {
+      aria: 'Line chart of adult disability claims received per fiscal year, FY2001 to FY2010, rising sharply in FY2009 and FY2010.',
+      yFmt: (v) => d3.format('.2~s')(v).replace('G', 'B'), tipFmt: comma, band: [2008, 2009], domain: [1500000, 2800000],
+      endLabels: true, endFmt: (v) => (v / 1e6).toFixed(2) + 'M'
+    });
+  });
+
+  dash.draw('patrend', (el) => {
+    if (!failMsg(el, ['pa'])) return;
+    lineChart(el, dash.data('pa').data, [
+      {key: 'pa_adult_approval_pct', label: 'Pennsylvania', color: dash.colors[0]},
+      {key: 'rest_of_region_adult_approval_pct', label: 'Rest of region', color: dash.colors[1]},
+      {key: 'us_adult_approval_pct', label: 'United States', color: dash.colors[2]}
+    ], {
+      aria: 'Line chart of adult approval rates from FY2001 to FY2010. Pennsylvania falls from about 50% to about 32%, crossing below the US and its region around FY2008.',
+      yFmt: (v) => v + '%', tipFmt: pct1, domain: [25, 55]
+    });
+  });
+
+  dash.draw('approval', (el) => {
+    if (!failMsg(el, ['approval', 'national'])) return;
+    const us = row('national', 2010);
+    const rows = dash.data('approval').data.slice().sort((a, b) => +b.adult_approval_pct - +a.adult_approval_pct);
+    barChart(el, rows, {
+      value: 'adult_approval_pct', fmt: pct1, max: 70, ref: us ? +us.adult_approval_pct : null, refLabel: us ? 'US ' + pct1(us.adult_approval_pct) : '',
+      aria: 'Horizontal bar chart of adult approval rate by state agency in FY2010, from about 63% in Puerto Rico to about 24% in Mississippi; Pennsylvania is at about 32%.',
+      tip: (r) => [[NAMES[r.state] || r.state], ['Adult approval', pct1(r.adult_approval_pct)], ['Rank', r.rank_high_to_low + ' of ' + rows.length], ['Adult decisions', comma(+r.adult_determinations)]]
+    });
+  });
+
+  dash.draw('surge_chart', (el) => {
+    if (!failMsg(el, ['surge', 'claims_change'])) return;
+    const all = dash.data('surge').data.slice().sort((a, b) => +b.pct_change - +a.pct_change);
+    const rows = all.slice(0, 12);
+    const pa = all.find((r) => r.state === 'PA');
+    if (pa && !rows.includes(pa)) rows.push(pa);
+    const c = dash.data('claims_change').data;
+    barChart(el, rows, {
+      value: 'pct_change', fmt: (v) => '+' + v.toFixed(1) + '%', step: 20, allValues: true, max: d3.max(rows, (r) => +r.pct_change) * 1.12,
+      ref: c, refLabel: 'US +' + (+c).toFixed(1) + '%',
+      aria: 'Horizontal bar chart of the change in adult claims from FY2007 to FY2010 for the 12 fastest-growing state agencies and Pennsylvania.',
+      tip: (r) => [[NAMES[r.state] || r.state], ['FY2007 claims', comma(+r.fy2007_claims)], ['FY2010 claims', comma(+r.fy2010_claims)], ['Change', '+' + (+r.pct_change).toFixed(1) + '%'], ['National rank', (all.indexOf(r) + 1) + ' of ' + all.length]]
+    });
+  });
+
+  dash.draw('ntable', (el) => {
+    const d = dash.data('national');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    el.replaceChildren(...d.data.map((r) => {
+      const tr = document.createElement('tr');
+      [String(r.fiscal_year), comma(+r.adult_claims_received), comma(+r.child_claims_received), comma(+r.decisions_made), comma(+r.approvals), (+r.adult_approval_pct).toFixed(1), (+r.adult_claims_per_1000).toFixed(2)].forEach((v) => { const td = document.createElement('td'); td.textContent = v; tr.append(td); });
+      return tr;
+    }));
+  });
+}
+</script>
